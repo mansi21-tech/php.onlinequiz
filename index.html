@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz App with Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div class="container" id="login-container">
+    <h2>Login to Start Quiz</h2>
+    <input type="text" id="username" placeholder="Enter your name" required>
+    <button id="start-btn">Start Quiz</button>
+  </div>
+
+  <!-- Quiz Page -->
+  <div class="container" id="quiz-container" style="display:none;">
+    <h2 id="question">Question Text</h2>
+    <ul>
+      <li><label><input type="radio" name="answer" value="a"><span id="a_text"></span></label></li>
+      <li><label><input type="radio" name="answer" value="b"><span id="b_text"></span></label></li>
+      <li><label><input type="radio" name="answer" value="c"><span id="c_text"></span></label></li>
+      <li><label><input type="radio" name="answer" value="d"><span id="d_text"></span></label></li>
+    </ul>
+    <button id="submit">Submit</button>
+  </div>
+
+  <!-- Result Page -->
+  <div class="container" id="result-container" style="display:none;">
+    <h2 id="result-message"></h2>
+    <p id="score-text"></p>
+    <button onclick="location.reload()">Try Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
